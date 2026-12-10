@@ -3,111 +3,139 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Maf · Maeve Byrne — exploradora e fotógrafa de lugares reais</title>
-<meta name="description" content="Maf (Maeve Byrne, @maevefala): exploradora e fotógrafa irlandesa em temporada no Sul do Brasil. Cachoeiras, praias, pousadas e restaurantes. Vídeos para o seu negócio.">
+<title>Maf · Maeve Byrne — exploradora, fotógrafa e filmmaker</title>
+<meta name="description" content="Maf (Maeve Byrne, @maevefala): exploradora, fotógrafa e filmmaker irlandesa em temporada no Sul do Brasil. Cachoeiras, praias, pousadas e restaurantes. Vídeos para o seu negócio.">
 <link rel="canonical" href="https://maevefala.com.br/">
-<meta name="theme-color" content="#0f241b">
+<meta name="theme-color" content="#07100c">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Maf · @maevefala">
-<meta property="og:title" content="Maf · Maeve Byrne — exploradora e fotógrafa">
-<meta property="og:description" content="Lugares reais do Sul do Brasil pelo olhar de uma irlandesa. Instagram, WhatsApp e vídeos para o seu negócio.">
+<meta property="og:title" content="Maf · exploradora, fotógrafa e filmmaker">
+<meta property="og:description" content="Lugares reais do Sul do Brasil pelo olhar de uma irlandesa. Mapa da temporada, filmes e vídeos para o seu negócio.">
 <meta property="og:url" content="https://maevefala.com.br/">
 <meta property="og:image" content="https://maevefala.com.br/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/maf-rosto.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Maf · @maevefala","url":"https://maevefala.com.br/","description":"Exploradora e fotógrafa de lugares reais, em temporada no Sul do Brasil.","sameAs":["https://www.instagram.com/maevefala","https://www.facebook.com/profile.php?id=61597186118440"]}
+{"@context":"https://schema.org","@type":"WebSite","name":"Maf · @maevefala","url":"https://maevefala.com.br/","description":"Exploradora, fotógrafa e filmmaker de lugares reais, em temporada no Sul do Brasil.","sameAs":["https://www.instagram.com/maevefala","https://www.facebook.com/profile.php?id=61597186118440"]}
 </script>
 <style>
-:root{--mata:#0f241b;--verde:#3fa27a;--verde2:#8fd6b4;--cobre:#c97a48;--cobre2:#e7a77a;--txt:#f3f6f2;--suave:rgba(243,246,242,.72);--vidro:rgba(255,255,255,.08);--vidro2:rgba(255,255,255,.13);--borda:rgba(255,255,255,.18);--r:22px}
+:root{--noite:#07100c;--mata:#0f241b;--verde2:#8fd6b4;--cobre:#c97a48;--cobre2:#e7a77a;--txt:#f1f4ef;--suave:rgba(241,244,239,.66);--vidro:rgba(255,255,255,.07);--borda:rgba(255,255,255,.14);--r:22px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;color:var(--txt);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:var(--mata);min-height:100vh}
-body:before{content:"";position:fixed;inset:-40px;z-index:-2;background:url(/img/maf-cachoeira.webp) center 30%/cover;filter:blur(26px) saturate(1.15);transform:scale(1.1)}
-body:after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(120% 70% at 20% 0%,rgba(63,162,122,.35),transparent 60%),radial-gradient(100% 60% at 100% 100%,rgba(201,122,72,.25),transparent 60%),linear-gradient(180deg,rgba(10,28,20,.70),rgba(10,28,20,.88))}
+body{margin:0;background:var(--noite);color:var(--txt);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.12;margin:0}
-.wrap{max-width:560px;margin:0 auto;padding:0 16px}
-.glass{background:var(--vidro);border:1px solid var(--borda);border-radius:var(--r);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 10px 30px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.16)}
-.hero{padding:18px 0 8px}
-.capa{position:relative;border-radius:28px;overflow:hidden;min-height:72vh;display:flex;align-items:flex-end;background:#16301f url(/img/maf-cachoeira.webp) center 28%/cover;border:1px solid var(--borda);box-shadow:0 20px 50px rgba(0,0,0,.35)}
-.capa:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(8,22,15,.85))}
-.capa .in{position:relative;z-index:1;padding:18px;width:100%}
-.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px;margin-bottom:12px}
-.dot{width:8px;height:8px;border-radius:50%;background:#5df0a8;box-shadow:0 0 0 4px rgba(93,240,168,.25)}
-.capa h1{font-size:42px}.capa p{margin:8px 0 18px;color:var(--suave)}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:600;border-radius:16px;padding:15px 18px;font-size:16px;border:0}
-.btn-cobre{background:linear-gradient(135deg,var(--cobre2),var(--cobre));color:#1d120a;box-shadow:0 8px 22px rgba(201,122,72,.35)}
-.btn-vidro{margin-top:10px;color:#fff}
-section{padding:30px 0}
-.kicker{color:var(--verde2);font-weight:600;font-size:12px;letter-spacing:.09em;text-transform:uppercase;margin-bottom:6px}
-h2{font-size:28px}
-.sub{color:var(--suave);margin:6px 0 18px}
-.redes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:16px;margin-bottom:12px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:34px}h2 em{font-style:italic;color:var(--cobre2)}
+.wrap{max-width:620px;margin:0 auto;padding:0 18px}
+.glass{background:var(--vidro);border:1px solid var(--borda);border-radius:var(--r);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.kicker{color:var(--cobre2);font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.sub{color:var(--suave);margin:10px 0 22px}
+section{padding:56px 0}
+.topo{position:fixed;top:10px;left:10px;right:10px;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:8px 8px 8px 14px;border-radius:99px;transition:background .3s}
+.marca{font-family:Fraunces,serif;font-size:20px;text-decoration:none;font-style:italic}
+.topo a.cta{background:linear-gradient(135deg,var(--cobre2),var(--cobre));color:#1d120a;text-decoration:none;font-weight:600;font-size:13px;padding:9px 14px;border-radius:99px}
+.abertura{position:relative;height:100svh;min-height:560px;overflow:hidden;display:flex;align-items:flex-end}
+.abertura .foto{position:absolute;inset:0;background:url(/img/maf-cachoeira.webp) center 30%/cover;animation:zoom 18s ease-out both}
+@keyframes zoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+.abertura:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,16,12,.25) 0%,transparent 30%,rgba(7,16,12,.55) 62%,var(--noite) 100%)}
+.abertura .in{position:relative;z-index:1;padding:0 20px 46px;width:100%;max-width:620px;margin:0 auto}
+.abertura small{display:block;letter-spacing:.3em;text-transform:uppercase;font-size:11px;color:var(--cobre2);opacity:0;animation:sobe 1s .6s forwards}
+.abertura h1{font-size:64px;margin:8px 0;opacity:0;animation:sobe 1.2s .9s forwards}
+.abertura h1 em{font-style:italic}
+.abertura p{color:var(--suave);max-width:420px;margin:0;opacity:0;animation:sobe 1.2s 1.3s forwards}
+@keyframes sobe{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.desce{display:block;margin-top:26px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--suave);text-decoration:none;opacity:0;animation:sobe 1s 1.8s forwards}
+.desce:after{content:"";display:block;width:1px;height:34px;background:linear-gradient(var(--cobre2),transparent);margin-top:10px;animation:pulsa 2s infinite}
+@keyframes pulsa{50%{opacity:.3}}
+.redes{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:16px 10px}
 .rede{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;font-size:11px;color:var(--suave);position:relative}
-.logo{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.25)}
+.logo{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25)}
 .logo svg{width:26px;height:26px;fill:#fff}
 .ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
-.fb{background:#0866FF}.wa{background:#25D366}.tt{background:#000;border:1px solid rgba(255,255,255,.2)}.yt{background:#FF0000}
-.breve{position:absolute;top:-6px;right:-2px;background:var(--cobre);color:#1d120a;font-size:9px;font-weight:700;padding:2px 6px;border-radius:99px}
-.linha{display:flex;gap:14px;align-items:center;padding:15px 16px;text-decoration:none;margin-top:10px}
-.linha b{display:block}.linha span{color:var(--suave);font-size:14px}
-.linha .seta{margin-left:auto;opacity:.6;font-size:20px}
-.rota{display:grid;gap:10px}
-.parada{padding:16px 18px}
-.parada small{color:var(--cobre2);font-weight:600;letter-spacing:.04em}
-.parada h3{font-size:21px;margin:3px 0}.parada p{margin:0;color:var(--suave);font-size:15px}
-.parada.agora{background:linear-gradient(135deg,rgba(63,162,122,.28),rgba(255,255,255,.06));border-color:rgba(143,214,180,.45)}
-.negocio{padding:22px 18px}
-.amostras{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:4px -18px 16px;padding:4px 18px 10px;scrollbar-width:none}
-.amostras::-webkit-scrollbar{display:none}
-.cel{flex:none;width:58%;scroll-snap-align:start;position:relative;border-radius:24px;padding:6px;background:linear-gradient(160deg,rgba(255,255,255,.35),rgba(255,255,255,.08));box-shadow:0 14px 30px rgba(0,0,0,.35)}
-.cel video{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:19px;background:#0b1a13}
-.cel .rot{position:absolute;left:14px;bottom:14px;font-size:12px;font-weight:600;padding:5px 10px;border-radius:99px;background:rgba(0,0,0,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.cel .som{position:absolute;right:14px;bottom:12px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:15px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.dica{font-size:12px;color:var(--suave);margin:-6px 0 14px}
-.passos{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:10px}
+.fb{background:#0866FF}.wa{background:#25D366}.tt{background:#000;border:1px solid rgba(255,255,255,.25)}.yt{background:#FF0000}
+.breve{position:absolute;top:-6px;right:0;background:var(--cobre);color:#1d120a;font-size:9px;font-weight:700;padding:2px 6px;border-radius:99px}
+#mapa{height:420px;border-radius:var(--r);overflow:hidden;border:1px solid var(--borda);background:#0b1410}
+.leaflet-container{font:inherit;background:#0b1410}
+.pino{width:18px;height:18px;border-radius:50%;background:var(--cobre2);box-shadow:0 0 0 6px rgba(231,167,122,.25),0 0 22px 6px rgba(231,167,122,.55)}
+.pino.agora{animation:brilho 1.8s infinite}
+@keyframes brilho{50%{box-shadow:0 0 0 12px rgba(231,167,122,.08),0 0 30px 10px rgba(231,167,122,.7)}}
+.leaflet-popup-content-wrapper{background:rgba(12,24,18,.92);color:var(--txt);border:1px solid var(--borda);border-radius:16px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.leaflet-popup-tip{background:rgba(12,24,18,.92)}
+.leaflet-popup-content{margin:14px 16px;font-size:14px;line-height:1.5}
+.leaflet-popup-content b{font-family:Fraunces,serif;font-weight:500;font-size:18px;display:block}
+.leaflet-popup-content small{color:var(--cobre2);font-weight:600;letter-spacing:.08em}
+.leaflet-control-attribution{background:rgba(0,0,0,.5)!important;color:#aaa!important}
+.leaflet-control-attribution a{color:#ccc!important}
+.legenda{display:flex;gap:16px;font-size:12px;color:var(--suave);margin-top:12px}
+.legenda i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--cobre2);margin-right:6px;box-shadow:0 0 10px var(--cobre2)}
+.filmes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:4px 18px 14px;scrollbar-width:none}
+.filmes::-webkit-scrollbar{display:none}
+.poster{flex:none;width:64%;scroll-snap-align:start;position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--borda);background:#111;cursor:pointer;padding:0;color:inherit;text-align:left;font:inherit}
+.poster video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.poster:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.85))}
+.poster .t{position:absolute;left:16px;right:16px;bottom:16px;z-index:1}
+.poster .t b{display:block;font-family:Fraunces,serif;font-weight:400;font-size:24px}
+.poster .t span{font-size:12px;color:var(--suave);letter-spacing:.06em}
+.poster .play{position:absolute;top:14px;right:14px;z-index:1;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:15px}
+.galeria{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -18px;padding:0 18px 10px;scrollbar-width:none}
+.galeria::-webkit-scrollbar{display:none}
+.galeria figure{flex:none;width:86%;margin:0;scroll-snap-align:center;position:relative}
+.galeria img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;display:block;border:1px solid var(--borda)}
+.galeria figcaption{font-size:13px;color:var(--suave);margin-top:10px}
+.galeria figcaption b{color:var(--txt);font-weight:500}
+.empresas{padding:24px 18px;background:linear-gradient(160deg,rgba(63,162,122,.16),rgba(255,255,255,.05))}
+.passos{list-style:none;padding:0;margin:18px 0;display:grid;gap:10px}
 .passos li{display:flex;gap:12px;align-items:flex-start;padding:13px 14px}
 .passos b{flex:none;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--cobre2),var(--cobre));color:#1d120a;display:grid;place-items:center;font-size:14px}
+.preco{display:flex;align-items:center;gap:16px;padding:16px 18px;margin-bottom:12px}
+.preco strong{font-family:Fraunces,serif;font-weight:500;font-size:40px;color:var(--cobre2);line-height:1}
 .inclui{margin:0;padding-left:16px;color:var(--suave);font-size:13px;white-space:nowrap}
-.preco{display:flex;align-items:baseline;gap:10px;padding:16px 18px;margin-bottom:12px}
-.preco strong{font-family:Fraunces,serif;font-size:38px;color:var(--cobre2)}
-.nota{font-size:13px;color:var(--suave);margin:12px 0 0}
-.sobre{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:start;padding:18px}
-.sobre img{width:92px;height:92px;border-radius:50%;object-fit:cover;border:2px solid var(--cobre2);box-shadow:0 0 0 5px rgba(231,167,122,.18)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:600;border-radius:16px;padding:15px 18px;font-size:16px;border:0}
+.btn svg{width:20px;height:20px;fill:#1d120a}
+.btn-cobre{background:linear-gradient(135deg,var(--cobre2),var(--cobre));color:#1d120a;box-shadow:0 8px 22px rgba(201,122,72,.3)}
+.btn-vidro{margin-top:10px;color:#fff}
+.nota{font-size:13px;color:var(--suave);margin:14px 0 0}
+.sobre{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:start}
+.sobre img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid var(--cobre2);box-shadow:0 0 0 6px rgba(231,167,122,.14)}
 .sobre p{margin:0 0 10px;color:var(--suave)}
-.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
-.num{padding:12px;text-align:center}.num strong{display:block;font-family:Fraunces,serif;font-size:26px;color:var(--cobre2)}.num small{color:var(--suave);font-size:12px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.num{padding:14px 8px;text-align:center}.num strong{display:block;font-family:Fraunces,serif;font-weight:500;font-size:28px;color:var(--cobre2)}.num small{color:var(--suave);font-size:12px}
+.linha{display:flex;gap:14px;align-items:center;padding:15px 16px;text-decoration:none;margin-top:10px}
+.linha b{display:block;font-weight:500}.linha span{color:var(--suave);font-size:14px}
 .em{margin-left:auto;font-size:11px;font-weight:700;color:#1d120a;background:var(--cobre2);padding:3px 8px;border-radius:99px;white-space:nowrap}
-footer{padding:26px 0 46px;text-align:center;color:var(--suave);font-size:13px}
+footer{padding:30px 0 50px;text-align:center;color:var(--suave);font-size:13px;border-top:1px solid var(--borda)}
 footer a{color:var(--txt);font-weight:600}
-@media (prefers-reduced-transparency:reduce){.glass{background:rgba(20,45,34,.92)}}
+.cinema{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:20px}
+.cinema.on{display:flex}
+.cinema video{max-width:100%;max-height:80vh;border-radius:18px}
+.cinema button{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--borda);background:rgba(255,255,255,.1);color:#fff;font-size:20px}
+@media (min-width:700px){.abertura h1{font-size:88px}.poster{width:38%}.galeria figure{width:46%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.abertura small,.abertura h1,.abertura p,.desce{opacity:1}}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="wrap">
-    <div class="capa">
-      <div class="in">
-        <span class="tag glass"><span class="dot"></span>Temporada Sul do Brasil · explorando agora</span>
-        <h1>Oi, eu sou a Maf</h1>
-        <p>Exploradora e fotógrafa irlandesa. Mostro lugares reais do jeito que eles são: com calma e de verdade.</p>
-        <a class="btn btn-cobre" href="https://www.instagram.com/maevefala">Me segue no Instagram</a>
-        <a class="btn btn-vidro glass" href="#negocio">Quero um vídeo do meu lugar</a>
-      </div>
-    </div>
-  </div>
+<header class="topo glass">
+  <a class="marca" href="#">Maf</a>
+  <a class="cta" href="#negocio">Vídeo pro seu negócio</a>
 </header>
 
+<section class="abertura" style="padding:0">
+  <div class="foto" role="img" aria-label="Maf com a câmera em frente a uma cachoeira"></div>
+  <div class="in">
+    <small>Exploradora · Fotógrafa · Filmmaker</small>
+    <h1>Maeve <em>Byrne</em></h1>
+    <p>Irlandesa em temporada no Sul do Brasil. Mostro lugares reais do jeito que eles são: com calma e de verdade.</p>
+    <a class="desce" href="#mapa-sec">Explorar</a>
+  </div>
+</section>
+
 <main>
-<section>
+<section style="padding-top:10px">
   <div class="wrap">
-    <div class="kicker">Me acompanha</div>
-    <h2>Tudo meu, num lugar só</h2>
-    <p class="sub">Toca na rede que você mais usa.</p>
     <nav class="redes glass" aria-label="Redes sociais">
       <a class="rede" href="https://www.instagram.com/maevefala"><span class="logo ig"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span>Instagram</a>
       <a class="rede" href="https://www.facebook.com/profile.php?id=61597186118440"><span class="logo fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span>Facebook</a>
@@ -115,43 +143,59 @@ footer a{color:var(--txt);font-weight:600}
       <a class="rede" href="https://www.instagram.com/maevefala"><span class="logo tt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span><span class="breve">em breve</span>TikTok</a>
       <a class="rede" href="https://www.instagram.com/maevefala"><span class="logo yt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span><span class="breve">em breve</span>YouTube</a>
     </nav>
-    <a class="linha glass" href="https://www.instagram.com/maevefala"><span class="logo ig" style="width:44px;height:44px;border-radius:13px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><div><b>@maevefala</b><span>Reels, fotos e Stories todo dia</span></div><span class="seta">›</span></a>
+  </div>
+</section>
+
+<section id="mapa-sec">
+  <div class="wrap">
+    <div class="kicker">Mapa da temporada</div>
+    <h2>Por onde eu <em>ando</em></h2>
+    <p class="sub">Toque nos pontos acesos para ver cada parada.</p>
+    <div id="mapa" aria-label="Mapa das paradas da Maf no litoral de Santa Catarina"></div>
+    <div class="legenda"><span><i></i>Paradas da temporada</span><span>Litoral de Santa Catarina</span></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="kicker">Rota da temporada</div>
-    <h2>O Sul primeiro, depois o mundo</h2>
-    <p class="sub">Por onde estou passando agora.</p>
-    <div class="rota">
-      <div class="parada agora glass"><small>AGORA · FIM DE ANO</small><h3>Litoral catarinense</h3><p>Balneário Camboriú, Bombinhas e Porto Belo: praias, passeios de barco, pousadas e restaurantes.</p></div>
-      <div class="parada glass"><small>PARADA 02</small><h3>Cachoeiras e trilhas do Sul</h3><p>Mata, água gelada e lugares que pouca gente conhece.</p></div>
-      <div class="parada glass"><small>PARADA 03</small><h3>Paraná</h3><p>Cidades, cafés e a natureza do interior.</p></div>
-      <div class="parada glass"><small>PARADA 04</small><h3>Rio Grande do Sul</h3><p>Serra, costumes gaúchos e muita comida boa.</p></div>
+    <div class="kicker">Filmes</div>
+    <h2>Lugares em <em>movimento</em></h2>
+    <p class="sub">Toque num filme para assistir com som.</p>
+    <div class="filmes">
+      <button class="poster" type="button" data-video="/video/amostra1.mp4"><video src="/video/amostra1.mp4" poster="/video/amostra1.jpg" muted loop playsinline autoplay preload="metadata"></video><span class="play glass">▶</span><span class="t"><b>Mesa posta</b><span>RESTAURANTE · 10 s</span></span></button>
+      <button class="poster" type="button" data-video="/video/amostra2.mp4"><video src="/video/amostra2.mp4" poster="/video/amostra2.jpg" muted loop playsinline autoplay preload="metadata"></video><span class="play glass">▶</span><span class="t"><b>Noite no bistrô</b><span>BISTRÔ · 10 s</span></span></button>
+      <button class="poster" type="button" data-video="/video/amostra3.mp4"><video src="/video/amostra3.mp4" poster="/video/amostra3.jpg" muted loop playsinline autoplay preload="metadata"></video><span class="play glass">▶</span><span class="t"><b>Água gelada</b><span>CACHOEIRA · 10 s</span></span></button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Galeria</div>
+    <h2>Pelas minhas <em>lentes</em></h2>
+    <p class="sub">Arraste para o lado.</p>
+    <div class="galeria">
+      <figure><img src="/img/maf-cachoeira.webp" alt="Maf na trilha em frente a uma cachoeira" loading="lazy"><figcaption><b>Trilha da cachoeira</b> · cheguei cedo, só eu e o barulho da água</figcaption></figure>
+      <figure><img src="/video/amostra3.jpg" alt="Maf numa trilha de mata" loading="lazy"><figcaption><b>Mata adentro</b> · a câmera sempre no pescoço</figcaption></figure>
+      <figure><img src="/video/amostra2.jpg" alt="Maf num bistrô à noite" loading="lazy"><figcaption><b>Depois da trilha</b> · um jantar com calma</figcaption></figure>
+      <figure><img src="/img/maf-selfie.webp" alt="Selfie da Maf em casa" loading="lazy"><figcaption><b>Em casa</b> · editando as fotos do dia</figcaption></figure>
     </div>
   </div>
 </section>
 
 <section id="negocio">
   <div class="wrap">
-    <div class="negocio glass">
-      <div class="kicker" style="color:var(--cobre2)">Para empresas</div>
-      <h2>Um vídeo da Maf no seu lugar</h2>
-      <p class="sub">Pousadas, hotéis, restaurantes, passeios e lojas: eu apresento o seu lugar num vídeo vertical, pronto para Reels, Stories e anúncios.</p>
-      <div class="amostras">
-        <div class="cel"><video src="/video/amostra1.mp4" poster="/video/amostra1.jpg" muted loop playsinline autoplay preload="metadata"></video><span class="rot">Restaurante</span><button class="som" type="button" aria-label="Ouvir">🔇</button></div>
-        <div class="cel"><video src="/video/amostra2.mp4" poster="/video/amostra2.jpg" muted loop playsinline autoplay preload="metadata"></video><span class="rot">Bistrô</span><button class="som" type="button" aria-label="Ouvir">🔇</button></div>
-        <div class="cel"><video src="/video/amostra3.mp4" poster="/video/amostra3.jpg" muted loop playsinline autoplay preload="metadata"></video><span class="rot">Cachoeira</span><button class="som" type="button" aria-label="Ouvir">🔇</button></div>
-      </div>
-      <p class="dica">Arraste para o lado e toque em 🔇 para ouvir.</p>
+    <div class="empresas glass">
+      <div class="kicker">Trabalhe comigo</div>
+      <h2>Um filme da Maf no <em>seu lugar</em></h2>
+      <p class="sub" style="margin-bottom:0">Pousadas, hotéis, restaurantes, passeios e lojas: eu apresento o seu lugar num vídeo vertical, pronto para Reels, Stories e anúncios.</p>
       <ul class="passos">
         <li class="glass"><b>1</b><span>Você me manda o nome do lugar e as fotos que mais gosta.</span></li>
         <li class="glass"><b>2</b><span>Eu preparo uma prévia e te mostro antes de qualquer pagamento.</span></li>
         <li class="glass"><b>3</b><span>Aprovou? Você recebe o vídeo completo para usar onde quiser.</span></li>
       </ul>
-      <div class="preco glass"><div><small style="color:var(--suave)">Preço de lançamento</small><br><strong>R$ 147</strong></div><ul class="inclui"><li>1 vídeo de 30 a 45 s</li><li>2 cortes de 15 s</li><li>com legenda</li></ul></div>
-      <a class="btn btn-cobre" href="https://wa.me/554791669122?text=Oi%2C%20Maf!%20Quero%20um%20v%C3%ADdeo%20do%20meu%20lugar."><svg viewBox="0 0 24 24" aria-hidden="true" style="width:20px;height:20px;fill:#1d120a"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Pedir minha prévia no WhatsApp</a>
+      <div class="preco glass"><div><small style="color:var(--suave)">Lançamento</small><br><strong>R$ 147</strong></div><ul class="inclui"><li>1 vídeo de 30 a 45 s</li><li>2 cortes de 15 s</li><li>com legenda</li></ul></div>
+      <a class="btn btn-cobre" href="https://wa.me/554791669122?text=Oi%2C%20Maf!%20Quero%20um%20v%C3%ADdeo%20do%20meu%20lugar."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Pedir minha prévia no WhatsApp</a>
       <p class="nota">Os vídeos são criados com inteligência artificial a partir das fotos reais do seu lugar, sem precisar de visita. Assim sai rápido e com preço justo.</p>
     </div>
   </div>
@@ -160,39 +204,38 @@ footer a{color:var(--txt);font-weight:600}
 <section>
   <div class="wrap">
     <div class="kicker">Quem é a Maf</div>
-    <div class="sobre glass">
-      <img src="/img/maf-rosto.webp" alt="Maf sorrindo em casa" width="92" height="92" loading="lazy">
+    <div class="sobre">
+      <img src="/img/maf-rosto.webp" alt="Maf sorrindo em casa" width="96" height="96" loading="lazy">
       <div>
-        <h2 style="font-size:25px;margin-bottom:8px">Maeve Byrne</h2>
-        <p>Nasci na Irlanda e morei no Brasil, foi aqui que aprendi português, a abraçar mais e a aproveitar o sol. Agora estou de volta em temporada, fotografando o país de ponta a ponta.</p>
+        <h2 style="font-size:28px;margin-bottom:10px">Oi, eu sou a <em>Maf</em></h2>
+        <p>Nasci na Irlanda e morei no Brasil, foi aqui que aprendi português, a abraçar mais e a aproveitar o sol. Agora estou de volta em temporada, fotografando e filmando o país de ponta a ponta.</p>
         <p>Viajo com calma e sem luxo, e mostro cada lugar do jeito que ele é.</p>
       </div>
     </div>
     <div class="nums">
       <div class="num glass"><strong>28</strong><small>anos</small></div>
       <div class="num glass"><strong>2</strong><small>países que chamo de casa</small></div>
-      <div class="num glass"><strong>4</strong><small>paradas na temporada</small></div>
+      <div class="num glass"><strong>3</strong><small>paradas no mapa</small></div>
     </div>
   </div>
 </section>
 
-<section style="padding-top:6px">
+<section style="padding-top:0">
   <div class="wrap">
     <div class="kicker">Para levar com você</div>
-    <h2>O que eu uso e indico</h2>
-    <p class="sub">Nos destaques do meu Instagram.</p>
-    <a class="linha glass" href="https://www.instagram.com/maevefala"><div><b>🎒 Achadinhos de trilha e viagem</b><span>Mochila, câmera, capa de chuva e mais</span></div><span class="seta">›</span></a>
+    <h2>O que eu uso e <em>indico</em></h2>
+    <a class="linha glass" href="https://www.instagram.com/maevefala"><div><b>🎒 Achadinhos de trilha e viagem</b><span>Mochila, câmera, capa de chuva e mais</span></div></a>
     <a class="linha glass" href="https://www.instagram.com/maevefala"><div><b>🗺️ Guia: viajar e fotografar gastando pouco</b><span>Roteiros com custos reais</span></div><span class="em">Em breve</span></a>
     <a class="linha glass" href="https://www.instagram.com/maevefala"><div><b>✨ Clube da Maf</b><span>Bastidores e séries exclusivas</span></div><span class="em">Em breve</span></a>
   </div>
 </section>
 
-<section style="padding-top:6px">
+<section style="padding-top:0">
   <div class="wrap">
     <div class="kicker">Parcerias e publis</div>
-    <h2>Vamos fazer algo juntos?</h2>
+    <h2>Vamos fazer algo <em>juntos?</em></h2>
     <p class="sub">Marcas de viagem, fotografia, outdoor e skincare. Toda publi vem identificada.</p>
-    <a class="btn btn-cobre" href="https://wa.me/554791669122?text=Oi%2C%20Maf!%20Quero%20falar%20sobre%20uma%20parceria."><svg viewBox="0 0 24 24" aria-hidden="true" style="width:20px;height:20px;fill:#1d120a"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Chamar no WhatsApp</a>
+    <a class="btn btn-cobre" href="https://wa.me/554791669122?text=Oi%2C%20Maf!%20Quero%20falar%20sobre%20uma%20parceria."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Chamar no WhatsApp</a>
     <a class="btn btn-vidro glass" href="mailto:daniamo2026@gmail.com?subject=Parceria%20com%20a%20Maf%20%40maevefala">Enviar proposta por e-mail</a>
   </div>
 </section>
@@ -204,14 +247,34 @@ footer a{color:var(--txt);font-weight:600}
     <p>A Maf é uma personagem criada com inteligência artificial.</p>
   </div>
 </footer>
+
+<div class="cinema" id="cinema" role="dialog" aria-label="Filme"><button type="button" aria-label="Fechar">✕</button><video controls playsinline></video></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
-document.querySelectorAll('.cel').forEach(function(c){
-  var v=c.querySelector('video'), b=c.querySelector('.som');
-  b.addEventListener('click',function(){
-    document.querySelectorAll('.cel video').forEach(function(o){ if(o!==v){o.muted=true; o.parentNode.querySelector('.som').textContent='🔇';} });
-    v.muted=!v.muted; if(!v.muted){v.currentTime=0; v.play();} b.textContent=v.muted?'🔇':'🔊';
-  });
-});
+(function(){
+  var topo=document.querySelector('.topo');
+  addEventListener('scroll',function(){topo.style.background=scrollY>80?'rgba(7,16,12,.72)':'';},{passive:true});
+  try{
+    var m=L.map('mapa',{scrollWheelZoom:false,zoomControl:false}).setView([-27.07,-48.58],10); m.attributionControl.setPrefix('Leaflet');
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Mapa &copy; Esri'}).addTo(m);
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16}).addTo(m);
+    var paradas=[
+      {n:'Balneário Camboriú',c:[-26.9906,-48.6348],t:'Prédios, praia e a roda-gigante na beira-mar.',agora:true},
+      {n:'Bombinhas',c:[-27.1440,-48.5130],t:'Água clarinha, trilhas e praias escondidas.'},
+      {n:'Porto Belo',c:[-27.1586,-48.5531],t:'Barco até a ilha e o pôr do sol na enseada.'}
+    ];
+    paradas.forEach(function(p){
+      var ic=L.divIcon({className:'',html:'<div class="pino'+(p.agora?' agora':'')+'"></div>',iconSize:[18,18],iconAnchor:[9,9]});
+      L.marker(p.c,{icon:ic}).addTo(m).bindPopup('<small>'+(p.agora?'AGORA':'PRÓXIMA PARADA')+'</small><b>'+p.n+'</b>'+p.t+'<br><a href="https://www.instagram.com/maevefala" style="color:#e7a77a">Ver no Instagram →</a>');
+    });
+  }catch(e){document.getElementById('mapa').innerHTML='<p style="padding:20px;color:#aaa">Litoral catarinense: Balneário Camboriú, Bombinhas e Porto Belo.</p>';}
+  var cin=document.getElementById('cinema'), cv=cin.querySelector('video');
+  document.querySelectorAll('.poster').forEach(function(p){p.addEventListener('click',function(){cv.src=p.dataset.video;cin.classList.add('on');cv.play();});});
+  function fecha(){cv.pause();cv.removeAttribute('src');cv.load();cin.classList.remove('on');}
+  cin.querySelector('button').addEventListener('click',fecha);
+  cin.addEventListener('click',function(e){if(e.target===cin)fecha();});
+})();
 </script>
 </body>
 </html>
