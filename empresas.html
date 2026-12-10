@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Um vídeo do seu lugar, pronto para atrair clientes">
-<meta property="og:description" content="Vídeos verticais para Reels, Stories e anúncios. Prévia grátis antes de pagar. R$ 147.">
+<meta property="og:description" content="Vídeos verticais para Reels, Stories e anúncios. Prévia grátis antes de pagar. A partir de R$ 97.">
 <meta property="og:url" content="https://maevefala.com.br/empresas">
 <meta property="og:image" content="https://maevefala.com.br/video/amostra1.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -58,6 +58,17 @@ h1{font-size:40px}
 .preco small{color:var(--suave)}
 .preco strong{display:block;font-family:Fraunces,serif;font-weight:500;font-size:56px;color:var(--cobre2);line-height:1.1;margin:6px 0}
 .preco p{margin:4px 0 0;color:var(--suave);font-size:14px}
+.pacotes{display:grid;gap:12px}
+.pac{padding:18px;position:relative}
+.pac-t{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.pac-t b{font-family:Fraunces,serif;font-weight:500;font-size:22px}
+.pac-t strong{font-family:Fraunces,serif;font-weight:500;font-size:30px;color:var(--cobre2)}
+.pac p{color:var(--suave);font-size:14px;margin:6px 0 8px}
+.pac ul{margin:0;padding-left:18px;font-size:14px}
+.pac .btn{margin-top:14px;padding:13px 16px;font-size:15px}
+.btn-vidro{color:#fff}
+.destaque-pac{border-color:rgba(231,167,122,.6);background:linear-gradient(160deg,rgba(201,122,72,.18),rgba(255,255,255,.05))}
+.selo{position:absolute;top:-10px;right:16px;background:linear-gradient(135deg,var(--cobre2),var(--cobre));color:#1d120a;font-size:11px;font-weight:700;padding:4px 10px;border-radius:99px}
 details{padding:14px 16px;margin-bottom:10px}
 summary{font-weight:600;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
@@ -79,7 +90,7 @@ footer a{color:var(--txt)}
   <section style="padding-top:0">
     <span class="para glass" id="para" hidden></span>
     <h1>Um vídeo do seu lugar, pronto para <em>atrair clientes</em></h1>
-    <p class="sub">Vídeo vertical para Reels, Stories e anúncios, apresentado pela Maf. Você vê uma prévia grátis antes de pagar qualquer coisa.</p>
+    <p class="sub">Vídeo vertical para Reels, Stories e anúncios: com a Maf, só cinematográfico ou os dois juntos. Você vê uma prévia grátis antes de pagar qualquer coisa.</p>
     <div class="destaque"><video id="dest" src="/video/amostra1.mp4" poster="/video/amostra1.jpg" muted loop playsinline autoplay preload="metadata"></video><button type="button" id="som">🔇 Ouvir</button></div>
     <a class="btn btn-cobre zap" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Quero minha prévia grátis</a>
     <div class="selos"><span class="glass">✓ Prévia grátis</span><span class="glass">✓ Sem visita</span><span class="glass">✓ 2 ajustes inclusos</span></div>
@@ -96,12 +107,12 @@ footer a{color:var(--txt)}
   </section>
 
   <section>
-    <div class="kicker">O que você recebe</div>
+    <div class="kicker">Em todos os pacotes</div>
     <h2>Tudo pronto para <em>postar</em></h2>
     <div class="recebe" style="margin-top:18px">
-      <div class="item glass"><i>🎬</i><div><b>1 vídeo de 30 a 45 segundos</b><small>Vertical, para Reels e anúncios</small></div></div>
-      <div class="item glass"><i>✂️</i><div><b>2 cortes de 15 segundos</b><small>Para os Stories da semana</small></div></div>
-      <div class="item glass"><i>💬</i><div><b>Legenda no vídeo</b><small>Para quem assiste sem som</small></div></div>
+      <div class="item glass"><i>🎬</i><div><b>Vertical 9:16</b><small>Pronto para Reels, Stories, WhatsApp e anúncios</small></div></div>
+      <div class="item glass"><i>🆓</i><div><b>Prévia grátis</b><small>Você vê antes de pagar qualquer coisa</small></div></div>
+      <div class="item glass"><i>🔁</i><div><b>2 ajustes inclusos</b><small>Para deixar do seu jeito</small></div></div>
       <div class="item glass"><i>📍</i><div><b>Só o que o seu lugar tem</b><small>Feito a partir das suas fotos reais, sem inventar nada</small></div></div>
     </div>
   </section>
@@ -116,12 +127,14 @@ footer a{color:var(--txt)}
     </ul>
   </section>
 
-  <section>
-    <div class="preco glass">
-      <small>Preço de lançamento</small>
-      <strong>R$ 147</strong>
-      <p>Pix: metade para começar e metade na entrega.</p>
-      <a class="btn btn-cobre zap" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Pedir minha prévia no WhatsApp</a>
+  <section id="pacotes">
+    <div class="kicker">Pacotes</div>
+    <h2>Escolha o seu <em>vídeo</em></h2>
+    <p class="sub">Preços de lançamento. Pix: metade para começar e metade na entrega.</p>
+    <div class="pacotes">
+      <div class="pac glass"><div class="pac-t"><b>Cinematográfico</b><strong>R$ 97</strong></div><p>A câmera passeia pelo seu lugar, com movimento suave e música calma. Sem personagem.</p><ul><li>1 vídeo de 20 a 30 s</li><li>Feito só com as suas fotos reais</li></ul><a class="btn btn-vidro glass zap" data-pac="Cinematográfico" href="#">Quero este</a></div>
+      <div class="pac glass destaque-pac"><span class="selo">Mais completo</span><div class="pac-t"><b>Combo</b><strong>R$ 197</strong></div><p>A Maf apresenta o seu lugar e depois vem o passeio cinematográfico pelo espaço.</p><ul><li>1 vídeo de 30 a 45 s</li><li>2 cortes de 15 s para Stories</li><li>Legenda no vídeo</li></ul><a class="btn btn-cobre zap" data-pac="Combo" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Quero o combo</a></div>
+      <div class="pac glass"><div class="pac-t"><b>Com a Maf</b><strong>R$ 147</strong></div><p>A Maf apresenta o seu lugar falando, como uma visitante contando a experiência.</p><ul><li>1 vídeo de 30 a 45 s</li><li>2 cortes de 15 s para Stories</li><li>Legenda no vídeo</li></ul><a class="btn btn-vidro glass zap" data-pac="Com a Maf" href="#">Quero este</a></div>
     </div>
   </section>
 
@@ -142,7 +155,7 @@ footer a{color:var(--txt)}
   var q=new URLSearchParams(location.search), lugar=(q.get('para')||'').replace(/[<>]/g,'').slice(0,60).trim();
   var msg='Oi, Maf! Quero uma prévia grátis'+(lugar?' para '+lugar:' do meu lugar')+'.';
   if(lugar){var el=document.getElementById('para'); el.textContent='Preparado para: '+lugar; el.hidden=false; document.title='Vídeo para '+lugar+' · Maf';}
-  document.querySelectorAll('.zap').forEach(function(a){a.href='https://wa.me/554791669122?text='+encodeURIComponent(msg);});
+  document.querySelectorAll('.zap').forEach(function(a){var m=a.dataset.pac?msg.replace('.',' (pacote '+a.dataset.pac+').'):msg; a.href='https://wa.me/554791669122?text='+encodeURIComponent(m);});
   var d=document.getElementById('dest'), s=document.getElementById('som');
   s.addEventListener('click',function(){d.muted=!d.muted; if(!d.muted){d.currentTime=0;d.play();} s.textContent=d.muted?'🔇 Ouvir':'🔊 Som ligado';});
   var cin=document.getElementById('cinema'), cv=cin.querySelector('video');
